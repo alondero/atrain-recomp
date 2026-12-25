@@ -1,0 +1,33 @@
+# A-Train. Build with:  python -m centris build .
+[game]
+name = "A-Train"
+exe = "atrain"  # atrain.exe on Windows; written next to this file
+data_dir = "ATrainData"  # saves and preferences live here, next to the executable
+default_save = "A-Train.save"
+
+[source]
+# Your own copy of the original game: a StuffIt/Compact Pro archive, a disk image or a MacBinary
+# file. It is not committed; set the real path in game.local.toml or pass --source to the build.
+archive = "a-train.zip"
+app = "BW.dsk:A-Train"
+# The release this project is made for; another one is rejected.
+rsrc_sha256 = "2ebda102792e314e6d576c02fc258a812dc24ba0fb63a6d98f25db061dc854fe"
+
+# Documents the game opens at run time are copied into the data folder:
+[[source.files]]
+from = "Color.dsk:ATrainColor.res"
+
+[[source.files]]
+from = "BW.dsk:ATrainB&W.res"
+
+[runtime]
+scale = 2  # screen pixels per Mac pixel; 0 remembers the user's choice
+controls = "classic"  # "classic" System 7 look, or "modern" flat desktop-style controls
+backend = "auto"  # auto: win32 on Windows, sdl2 on Linux
+screen_depth = 4  # the game is drawn for 16 colours and asks to switch to them
+screen = "640x480"
+
+# The sound driver, which the game unpacks into the heap.
+[[m68k.module]]
+resource = "MDRV"
+packing = "ciphered-lzss"

@@ -1,0 +1,24 @@
+# The original game and anything derived from it: supplied by each user, never committed
+/a-train.zip
+*.sit
+*.SIT
+*.zip
+*.dsk
+*.img
+*.rsrc
+ATrainData/
+build/
+dist/
+/atrain
+/atrain.exe
+SDL2.dll
+
+# Local environment and tooling
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.ruff_cache/
+.claude/
+CLAUDE.local.md
+game.local.toml
