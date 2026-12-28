@@ -31,3 +31,6 @@ screen = "640x480"
 [[m68k.module]]
 resource = "MDRV"
 packing = "ciphered-lzss"
+
+[android]
+icon = "original"
