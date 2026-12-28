@@ -9,6 +9,8 @@
 ATrainData/
 build/
 dist/
+*.apk
+*.keystore
 /atrain
 /atrain.exe
 SDL2.dll
